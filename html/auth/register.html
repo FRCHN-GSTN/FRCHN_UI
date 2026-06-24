@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - FRCHN UI</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="../../assets/vendor/tabler-icons/tabler-icons.min.css">
+  <!-- Fonts -->
+  
+  
+  <link href="../../assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+
+  <div class="auth-wrapper">
+    <div class="card border-0 auth-card">
+      <div class="text-center mb-4">
+        <h2 class="font-headings" style="color: var(--color-green-dark);">FRCHN UI</h2>
+        <p class="text-muted small">Create your premium account today</p>
+      </div>
+
+      <form action="login.html" method="GET">
+        <div class="mb-3">
+          <label class="form-label text-muted small fw-semibold">Username</label>
+          <input type="text" class="form-control py-2" placeholder="username" style="border-radius: 8px;" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label text-muted small fw-semibold">Email Address</label>
+          <input type="email" class="form-control py-2" placeholder="name@domain.com" style="border-radius: 8px;" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label text-muted small fw-semibold">Password</label>
+          <input type="password" class="form-control py-2" placeholder="••••••••" style="border-radius: 8px;" required>
+        </div>
+        <div class="mb-4 form-check">
+          <input type="checkbox" class="form-check-input" id="termsCheck" required>
+          <label class="form-check-label text-muted small" for="termsCheck">I agree to privacy policy & terms</label>
+        </div>
+        <button type="submit" class="btn w-100 fw-bold py-2" style="background: var(--color-green-dark); color: #fff; border-radius: 8px;">
+          Sign Up
+        </button>
+      </form>
+
+      <div class="text-center mt-4">
+        <p class="text-muted small mb-0">Already have an account? <a href="login.html" class="text-decoration-none" style="color: var(--color-teal-medium); font-weight: 600;">Sign in instead</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

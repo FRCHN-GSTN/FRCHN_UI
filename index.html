@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRCHN UI - Premium Bootstrap 5 Admin Dashboard Template</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="assets/vendor/tabler-icons/tabler-icons.min.css">
+  <!-- Fonts -->
+  <link href="assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .landing-hero {
+      background: linear-gradient(135deg, rgba(9, 20, 19, 0.95) 0%, rgba(40, 90, 72, 0.95) 100%);
+      color: #fff;
+      padding: 100px 0 140px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .landing-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 80px;
+      background: var(--bg-body);
+      clip-path: polygon(0 100%, 100% 100%, 100% 0);
+    }
+    .feature-box {
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-custom);
+      background-color: var(--bg-card);
+      padding: 30px;
+      height: 100%;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .feature-box:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--soft-shadow);
+    }
+    .feature-icon-wrapper {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(176, 228, 204, 0.2);
+      color: var(--color-teal-medium);
+      margin-bottom: 20px;
+    }
+    .preview-card {
+      border-radius: var(--border-radius-custom);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      transition: all 0.25s ease;
+      background-color: var(--bg-card);
+    }
+    .preview-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(9, 20, 19, 0.1);
+    }
+    .landing-nav {
+      background-color: rgba(9, 20, 19, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(176, 228, 204, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Landing Navigation -->
+  <nav class="navbar navbar-expand-lg landing-nav sticky-top py-3 navbar-dark">
+    <div class="container">
+      <a class="navbar-brand font-headings fw-bold fs-3 text-white" href="#">FRCHN UI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landingMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="landingMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3 align-items-center">
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="#features">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="#layouts">Layouts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="#pricing">Pricing</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn text-white fw-bold px-4" href="html/vertical-menu-template-no-customizer/index.html" style="background: var(--color-teal-medium); border-radius: 8px;">
+              Live Preview
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="landing-hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+          <span class="badge bg-success-subtle text-success p-2 mb-3 fw-bold" style="border-radius: 6px;">BOOTSTRAP 5 ADMIN TEMPLATE</span>
+          <h1 class="font-headings display-4 fw-bold text-white mb-3" style="line-height: 1.2;">
+            Modern, Clean & Premium Admin Dashboard
+          </h1>
+          <p class="text-white-50 fs-5 mb-4 mx-auto mx-lg-0" style="max-width: 500px;">
+            FRCHN UI adalah template dashboard admin statis berbasis Bootstrap 5 yang dirancang dengan palet warna hijau-mint estetik, fitur serba lokal, serta komponen interaktif lengkap.
+          </p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+            <a href="html/vertical-menu-template-no-customizer/index.html" class="btn btn-lg text-white fw-bold px-4 py-3" style="background: var(--color-teal-medium); border-radius: 8px;">
+              Explore Dashboard
+            </a>
+            <a href="#layouts" class="btn btn-lg btn-outline-light fw-bold px-4 py-3" style="border-radius: 8px;">
+              View Layouts
+            </a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="position-relative shadow-lg rounded-3" style="overflow: hidden; border: 4px solid rgba(255,255,255,0.1);">
+            <img src="https://picsum.photos/800/500?random=20" alt="dashboard preview" class="img-fluid d-block">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Key Features Section -->
+  <section class="py-5" id="features" style="background-color: var(--bg-body);">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="text-muted small fw-semibold text-uppercase tracking-wider">Why Choose Us</span>
+        <h2 class="font-headings fw-bold mt-2 mb-3" style="font-size: 2.25rem;">Key Template Features</h2>
+        <p class="text-muted mx-auto" style="max-width: 550px;">Dirancang dengan fokus pada fleksibilitas tata letak, kecepatan muat halaman, dan pengalaman pengguna.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-palette fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">Beautiful Palette</h5>
+            <p class="text-muted small mb-0">Tema warna hijau-mint kustom yang menenangkan mata dan memberikan kesan profesional modern.</p>
+          </div>
+        </div>
+        <!-- Feature 2 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-moon fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">Theme Switcher</h5>
+            <p class="text-muted small mb-0">Dukungan penuh untuk mode terang (Light), gelap (Dark), serta otomatisasi tema berbasis sistem.</p>
+          </div>
+        </div>
+        <!-- Feature 3 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-cloud-off fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">100% Local Assets</h5>
+            <p class="text-muted small mb-0">Seluruh berkas CSS, JS, Ikon, dan Font telah diunduh lokal demi keamanan dan aksesibilitas offline.</p>
+          </div>
+        </div>
+        <!-- Feature 4 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-layout-sidebar fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">8 Layout Shells</h5>
+            <p class="text-muted small mb-0">Pilihan variasi menu vertikal, horizontal top menu, combo menu, double top, hingga vibrant navbar.</p>
+          </div>
+        </div>
+        <!-- Feature 5 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-layout-kanban fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">Draggable Kanban</h5>
+            <p class="text-muted small mb-0">Aplikasi manajemen tugas interaktif dengan fitur seret kartu (drag-and-drop) berbasis Vanilla JS.</p>
+          </div>
+        </div>
+        <!-- Feature 6 -->
+        <div class="col-12 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper"><i class="ti ti-device-laptop fs-3"></i></div>
+            <h5 class="font-headings fw-bold mb-2">Fully Responsive</h5>
+            <p class="text-muted small mb-0">Layout responsif sempurna dari layar seluler ukuran 320px hingga layar desktop beresolusi 4K.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layout Previews Section -->
+  <section class="py-5" id="layouts" style="background-color: var(--bg-card);">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="text-muted small fw-semibold text-uppercase">Explore Variations</span>
+        <h2 class="font-headings fw-bold mt-2 mb-3" style="font-size: 2.25rem;">Interactive Layout Previews</h2>
+        <p class="text-muted mx-auto" style="max-width: 550px;">Pilih jenis tata letak navigasi yang paling sesuai untuk arsitektur informasi dashboard Anda.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Preview 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="preview-card h-100">
+            <img src="https://picsum.photos/400/250?random=30" class="img-fluid border-bottom" alt="vertical layout">
+            <div class="p-4">
+              <h6 class="font-headings fw-bold mb-2">Vertical Layout</h6>
+              <p class="text-muted text-xs mb-3">Tata letak klasik dengan sidebar samping kiri tetap dan navbar melayang di atas konten.</p>
+              <a href="html/vertical-menu-template-no-customizer/layout-vertical.html" class="btn btn-sm text-white fw-bold px-3" style="background: var(--color-green-dark); border-radius: 6px;">Preview</a>
+            </div>
+          </div>
+        </div>
+        <!-- Preview 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="preview-card h-100">
+            <img src="https://picsum.photos/400/250?random=31" class="img-fluid border-bottom" alt="top menu">
+            <div class="p-4">
+              <h6 class="font-headings fw-bold mb-2">Top Menu Layout</h6>
+              <p class="text-muted text-xs mb-3">Navigasi horizontal di bagian atas layar, memberikan ruang lebar penuh untuk konten.</p>
+              <a href="html/vertical-menu-template-no-customizer/layout-top.html" class="btn btn-sm text-white fw-bold px-3" style="background: var(--color-green-dark); border-radius: 6px;">Preview</a>
+            </div>
+          </div>
+        </div>
+        <!-- Preview 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="preview-card h-100">
+            <img src="https://picsum.photos/400/250?random=32" class="img-fluid border-bottom" alt="combo layout">
+            <div class="p-4">
+              <h6 class="font-headings fw-bold mb-2">Combo Menu Layout</h6>
+              <p class="text-muted text-xs mb-3">Menggabungkan menu vertikal di sisi kiri dengan navigasi horizontal atas terpisah.</p>
+              <a href="html/vertical-menu-template-no-customizer/layout-combo.html" class="btn btn-sm text-white fw-bold px-3" style="background: var(--color-green-dark); border-radius: 6px;">Preview</a>
+            </div>
+          </div>
+        </div>
+        <!-- Preview 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="preview-card h-100">
+            <img src="https://picsum.photos/400/250?random=33" class="img-fluid border-bottom" alt="double top">
+            <div class="p-4">
+              <h6 class="font-headings fw-bold mb-2">Double Top Menu</h6>
+              <p class="text-muted text-xs mb-3">Dua baris menu atas terpisah: pencarian/profil di baris atas, navigasi di baris bawah.</p>
+              <a href="html/vertical-menu-template-no-customizer/layout-double-top.html" class="btn btn-sm text-white fw-bold px-3" style="background: var(--color-green-dark); border-radius: 6px;">Preview</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Plan Section -->
+  <section class="py-5" id="pricing" style="background-color: var(--bg-body);">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="text-muted small fw-semibold text-uppercase">Pricing Plans</span>
+        <h2 class="font-headings fw-bold mt-2 mb-3" style="font-size: 2.25rem;">Simple Developer Licensing</h2>
+        <p class="text-muted mx-auto" style="max-width: 550px;">Lisensi transparan dan sederhana tanpa biaya tersembunyi untuk seluruh kebutuhan proyek Anda.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Plan 1 -->
+        <div class="col-12 col-md-5 col-lg-4">
+          <div class="card border-0 p-4 h-100 text-center">
+            <h5 class="font-headings fw-bold mb-1">Single License</h5>
+            <p class="text-muted small mb-4">Untuk penggunaan 1 proyek personal</p>
+            <h2 class="font-headings fw-bold mb-4" style="color: var(--color-green-dark);">$29</h2>
+            <hr class="dropdown-divider mb-4">
+            <ul class="text-start text-muted small ps-3 mb-4 flex-grow-1">
+              <li class="mb-2">1 Project domain</li>
+              <li class="mb-2">Full HTML source files</li>
+              <li class="mb-2">6 Months tech support</li>
+              <li class="mb-2">Free lifetime updates</li>
+            </ul>
+            <button class="btn text-white fw-bold py-2 w-100" style="background: var(--color-green-dark); border-radius: 8px;">Buy Single License</button>
+          </div>
+        </div>
+
+        <!-- Plan 2 (Featured) -->
+        <div class="col-12 col-md-5 col-lg-4">
+          <div class="card border-2 p-4 h-100 text-center border-success" style="border-color: var(--color-teal-medium) !important; position: relative;">
+            <span class="badge position-absolute top-0 start-50 translate-middle px-3 py-2 text-white" style="background: var(--color-teal-medium); border-radius: 20px;">RECOMMENDED</span>
+            <h5 class="font-headings fw-bold mb-1 mt-2">Unlimited License</h5>
+            <p class="text-muted small mb-4">Untuk agensi dan banyak proyek komersial</p>
+            <h2 class="font-headings fw-bold mb-4" style="color: var(--color-green-dark);">$149</h2>
+            <hr class="dropdown-divider mb-4">
+            <ul class="text-start text-muted small ps-3 mb-4 flex-grow-1">
+              <li class="mb-2">Unlimited domain projects</li>
+              <li class="mb-2">Commercial SaaS allowed</li>
+              <li class="mb-2">12 Months premium support</li>
+              <li class="mb-2">Free lifetime updates</li>
+              <li class="mb-2">Full Figma design file (bonus)</li>
+            </ul>
+            <button class="btn text-white fw-bold py-2 w-100" style="background: var(--color-teal-medium); border-radius: 8px;">Buy Unlimited License</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Landing Footer -->
+  <footer class="bg-dark text-white py-5" style="border-top: 1px solid rgba(176, 228, 204, 0.1);">
+    <div class="container py-3">
+      <div class="row g-4 align-items-center justify-content-between">
+        <div class="col-12 col-md-6 text-center text-md-start">
+          <h4 class="font-headings fw-bold text-white mb-2">FRCHN UI</h4>
+          <p class="text-white-50 small mb-0">Premium Bootstrap 5 static HTML admin dashboard template.</p>
+        </div>
+        <div class="col-12 col-md-6 text-center text-md-end">
+          <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-3">
+            <a href="#" class="text-white-50"><i class="ti ti-brand-github fs-4"></i></a>
+            <a href="#" class="text-white-50"><i class="ti ti-brand-twitter fs-4"></i></a>
+            <a href="#" class="text-white-50"><i class="ti ti-brand-facebook fs-4"></i></a>
+          </div>
+          <span class="text-white-50 small">© 2026 FRCHN UI • FRCHN-2026 V.1.0</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects Dashboard - FRCHN UI</title>
+  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/vendor/tabler-icons/tabler-icons.min.css">
+  
+  
+  <link href="../../assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <link href="../../assets/vendor/apexcharts/apexcharts.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+  <div id="sidebar-overlay"></div>
+  <div class="d-flex min-vh-100">
+    <aside id="sidebar" class="border-end d-flex flex-column">
+      <div class="p-4 d-flex align-items-center justify-content-between">
+        <h3 class="m-0 font-headings" style="color: var(--color-green-dark);">FRCHN UI</h3>
+        <button id="sidebarClose" class="btn btn-light d-lg-none border-0"><i class="ti ti-x"></i></button>
+      </div>
+                  <nav class="nav flex-column flex-grow-1 py-2">
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/index.html"><i class="ti ti-dashboard"></i> Dashboard</a>
+        <div class="sidebar-section" data-section="dashboards">
+          <div class="sidebar-section-header"><span><i class="ti ti-chart-bar me-2"></i>Dashboards</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="analytics.html"><i class="ti ti-chart-line"></i> Analytics</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="ecommerce.html"><i class="ti ti-shopping-cart"></i> E-Commerce</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="crm.html"><i class="ti ti-users"></i> CRM</a>
+            <a class="nav-link nav-link-custom rounded mb-1 active" href="projects.html"><i class="ti ti-briefcase"></i> Projects</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="apps">
+          <div class="sidebar-section-header"><span><i class="ti ti-apps me-2"></i>Apps</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/kanban.html"><i class="ti ti-layout-kanban"></i> Kanban Board</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/calendar.html"><i class="ti ti-calendar"></i> Calendar</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="layouts">
+          <div class="sidebar-section-header"><span><i class="ti ti-layout me-2"></i>Layouts</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-vertical.html"><i class="ti ti-layout-sidebar"></i> Vertical Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-top.html"><i class="ti ti-layout-topbar"></i> Top Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-combo.html"><i class="ti ti-layout-grid"></i> Combo Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-double-top.html"><i class="ti ti-layout-navbar"></i> Double Top</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-transparent-navbar.html"><i class="ti ti-eye"></i> Transparent</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-vibrant-navbar.html"><i class="ti ti-palette"></i> Vibrant</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-card-navbar.html"><i class="ti ti-id"></i> Card Navbar</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-inverted-navbar.html"><i class="ti ti-arrows-down-right"></i> Inverted</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="ecommerce">
+          <div class="sidebar-section-header"><span><i class="ti ti-report-money me-2"></i>Ecommerce</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-grid.html"><i class="ti ti-grid-dots"></i> Product Grid</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-list.html"><i class="ti ti-list"></i> Product List</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-detail.html"><i class="ti ti-package"></i> Product Detail</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/cart.html"><i class="ti ti-shopping-cart"></i> Cart</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/checkout.html"><i class="ti ti-credit-card"></i> Checkout</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/orders.html"><i class="ti ti-file-invoice"></i> Orders</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/invoice.html"><i class="ti ti-note"></i> Invoice</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="extended-ui">
+          <div class="sidebar-section-header"><span><i class="ti ti-component me-2"></i>Extended UI</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/accordion.html"><i class="ti ti-layout-list"></i> Accordion</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/alerts.html"><i class="ti ti-alert-triangle"></i> Alerts</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/buttons.html"><i class="ti ti-hand-click"></i> Buttons</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/cards.html"><i class="ti ti-square"></i> Cards</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/carousel.html"><i class="ti ti-carousel-horizontal"></i> Carousel</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/forms.html"><i class="ti ti-edit"></i> Forms</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/modals.html"><i class="ti ti-window-maximize"></i> Modals</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/pagination.html"><i class="ti ti-dots"></i> Pagination</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/progress.html"><i class="ti ti-progress"></i> Progress</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/tables.html"><i class="ti ti-table"></i> Tables</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/timeline.html"><i class="ti ti-git-commit"></i> Timeline</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/advanced-forms.html"><i class="ti ti-settings-automation"></i> Advanced Forms</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="auth">
+          <div class="sidebar-section-header"><span><i class="ti ti-lock me-2"></i>Authentication</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login.html"><i class="ti ti-login"></i> Login</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register.html"><i class="ti ti-user-plus"></i> Register</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/forgot-password.html"><i class="ti ti-key"></i> Forgot Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/reset-password.html"><i class="ti ti-refresh"></i> Reset Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-split.html"><i class="ti ti-layout-sidebar-right"></i> Login Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register-split.html"><i class="ti ti-user-check"></i> Register Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-cover.html"><i class="ti ti-photo"></i> Login Cover</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="errors">
+          <div class="sidebar-section-header"><span><i class="ti ti-alert-circle me-2"></i>Errors</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/404.html"><i class="ti ti-help"></i> Error 404</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/500.html"><i class="ti ti-server-crash"></i> Error 500</a>
+          </div>
+        </div>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/playground.html"><i class="ti ti-adjustments-alt"></i> Layout Playground</a>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/documentation.html"><i class="ti ti-book-2"></i> Documentation</a>
+      </nav>
+    </aside>
+    <div id="main-content" class="flex-grow-1 d-flex flex-column">
+      <header class="navbar navbar-expand-lg navbar-light mx-4 mt-3 px-4 rounded-3 border navbar-floating">
+        <button id="sidebarToggle" class="btn btn-light border-0 me-3"><i class="ti ti-menu-2 fs-4"></i></button>
+        <div class="flex-grow-1"><span class="font-headings fs-5 mb-0 text-muted">Dashboard / Projects</span></div>
+        <div class="d-flex align-items-center gap-3">
+          <button id="themeToggle" class="btn btn-light border-0"><i id="themeIcon" class="ti ti-moon fs-4 text-secondary"></i></button>
+          <div class="dropdown">
+  <button class="btn p-0 border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center" style="width:40px;height:40px;font-weight:bold;">U</div>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end shadow-lg" style="min-width:200px;">
+    <li class="px-3 py-2 border-bottom">
+      <div class="fw-semibold">John Doe</div>
+      <small class="text-muted">john@frchn.com</small>
+    </li>
+    <li><a class="dropdown-item" href="../extended-ui/forms.html"><i class="ti ti-user me-2"></i>My Profile</a></li>
+    <li><a class="dropdown-item" href="../vertical-menu-template-no-customizer/settings.html"><i class="ti ti-settings me-2"></i>Settings</a></li>
+    <li><a class="dropdown-item" href="../ecommerce/checkout.html"><i class="ti ti-credit-card me-2"></i>Billing</a></li>
+    <li><a class="dropdown-item" href="../vertical-menu-template-no-customizer/help-center.html"><i class="ti ti-lifebuoy me-2"></i>Help Center</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item text-danger" href="../auth/login.html"><i class="ti ti-logout me-2"></i>Log Out</a></li>
+  </ul>
+</div>
+        </div>
+      </header>
+      <main class="p-4 flex-grow-1">
+        <div class="row g-4 mb-4">
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card border-0 p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div><span class="text-muted fw-semibold">Total Projects</span><h2 class="mb-1 mt-2" style="font-weight: 700;">24</h2></div>
+                <div class="stat-icon bg-success-subtle text-success"><i class="ti ti-briefcase"></i></div>
+              </div>
+              <div class="d-flex align-items-center gap-1"><span class="badge bg-success-subtle text-success">+3 new</span><small class="text-muted">this week</small></div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card border-0 p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div><span class="text-muted fw-semibold">Active Tasks</span><h2 class="mb-1 mt-2" style="font-weight: 700;">148</h2></div>
+                <div class="stat-icon bg-info-subtle text-info"><i class="ti ti-checkbox"></i></div>
+              </div>
+              <div class="d-flex align-items-center gap-1"><span class="badge bg-warning-subtle text-warning">12 due today</span></div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card border-0 p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div><span class="text-muted fw-semibold">Team Members</span><h2 class="mb-1 mt-2" style="font-weight: 700;">16</h2></div>
+                <div class="stat-icon bg-warning-subtle text-warning"><i class="ti ti-users-group"></i></div>
+              </div>
+              <div class="d-flex align-items-center gap-1"><span class="badge bg-success-subtle text-success">8 online</span></div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card border-0 p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div><span class="text-muted fw-semibold">Completion Rate</span><h2 class="mb-1 mt-2" style="font-weight: 700;">72%</h2></div>
+                <div class="stat-icon bg-danger-subtle text-danger"><i class="ti ti-chart-donut"></i></div>
+              </div>
+              <div class="d-flex align-items-center gap-1"><span class="badge bg-success-subtle text-success">+8% vs last week</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mb-4">
+          <div class="col-12 col-lg-8">
+            <div class="card border-0 p-4">
+              <h4 class="font-headings mb-3">Task Completion Trend</h4>
+              <div id="projectChart" style="min-height: 350px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="card border-0 p-4 h-100">
+              <h4 class="font-headings mb-3">Task Distribution</h4>
+              <div id="taskDonut" style="min-height: 300px;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mb-4">
+          <div class="col-12 col-lg-8">
+            <div class="card border-0 p-4 h-100">
+              <h4 class="font-headings mb-3">Weekly Team Velocity (Hours Spent)</h4>
+              <div id="heatmapChart" style="min-height: 300px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="card border-0 p-4 h-100">
+              <h4 class="font-headings mb-3">Project Milestones</h4>
+              <div id="radialStatusChart" style="min-height: 300px;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card border-0 p-4">
+          <h4 class="font-headings mb-3">Active Projects</h4>
+          <div class="table-responsive">
+            <table class="table align-middle table-hover">
+              <thead><tr><th class="border-0 text-muted">Project</th><th class="border-0 text-muted">Team</th><th class="border-0 text-muted">Progress</th><th class="border-0 text-muted">Status</th><th class="border-0 text-muted">Deadline</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td class="fw-semibold">Website Redesign</td>
+                  <td><div class="d-flex"><div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center" style="width:30px;height:30px;font-size:12px;">JD</div><div class="rounded-circle bg-info text-white d-flex align-items-center justify-content-center ms-n2" style="width:30px;height:30px;font-size:12px;border:2px solid var(--bg-card);">AB</div></div></td>
+                  <td><div class="progress" style="height:8px;width:120px;border-radius:10px;"><div class="progress-bar" style="width:78%;background:var(--color-green-dark);border-radius:10px;"></div></div><small class="text-muted">78%</small></td>
+                  <td><span class="badge bg-success-subtle text-success" style="border-radius:6px;">On Track</span></td>
+                  <td>Dec 15, 2026</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Mobile App v2</td>
+                  <td><div class="d-flex"><div class="rounded-circle bg-warning text-white d-flex align-items-center justify-content-center" style="width:30px;height:30px;font-size:12px;">MK</div><div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center ms-n2" style="width:30px;height:30px;font-size:12px;border:2px solid var(--bg-card);">LP</div></div></td>
+                  <td><div class="progress" style="height:8px;width:120px;border-radius:10px;"><div class="progress-bar bg-warning" style="width:45%;border-radius:10px;"></div></div><small class="text-muted">45%</small></td>
+                  <td><span class="badge bg-warning-subtle text-warning" style="border-radius:6px;">At Risk</span></td>
+                  <td>Jan 20, 2027</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">API Integration</td>
+                  <td><div class="d-flex"><div class="rounded-circle bg-danger text-white d-flex align-items-center justify-content-center" style="width:30px;height:30px;font-size:12px;">RS</div></div></td>
+                  <td><div class="progress" style="height:8px;width:120px;border-radius:10px;"><div class="progress-bar bg-success" style="width:92%;border-radius:10px;"></div></div><small class="text-muted">92%</small></td>
+                  <td><span class="badge bg-info-subtle text-info" style="border-radius:6px;">Review</span></td>
+                  <td>Nov 30, 2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+            <!-- Footer -->
+      <footer class="content-footer footer bg-transparent py-3 px-4 border-top mt-auto" style="border-color: var(--border-color) !important;">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+          <span class="text-muted">&copy; 2026 <a href="#" class="text-decoration-none" style="color: var(--color-teal-medium); font-weight: 600;">FRCHN UI</a> &bull; All rights reserved.</span>
+          <span class="text-muted">FRCHN-2026 V.1.0</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../../assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="../../assets/js/config.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      const colors = window.TemplateConfig?.colors || { primary: '#408A71', secondary: '#B0E4CC' };
+      const currentTheme = localStorage.getItem('pref-theme') || 'light';
+      window.renderedCharts = window.renderedCharts || [];
+
+      const chart1 = new ApexCharts(document.querySelector("#projectChart"), {
+        series: [{ name: 'Completed', data: [18,25,22,30,28,35,40,38,42,48,45,52] },{ name: 'Pending', data: [12,8,14,10,15,9,11,13,8,10,12,7] }],
+        chart: { type: 'line', height: 350, fontFamily: 'Inter, sans-serif', toolbar: { show: false }, background: 'transparent' },
+        colors: [colors.primary, colors.secondary], dataLabels: { enabled: false }, stroke: { curve: 'smooth', width: 3 },
+        xaxis: { categories: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], axisBorder: { show: false }, axisTicks: { show: false } },
+        grid: { borderColor: 'rgba(64,138,113,0.1)', strokeDashArray: 4 }, legend: { position: 'top', horizontalAlign: 'right' },
+        theme: { mode: currentTheme }
+      });
+      chart1.render();
+      window.renderedCharts.push(chart1);
+
+      const chart2 = new ApexCharts(document.querySelector("#taskDonut"), {
+        series: [44, 55, 13], chart: { type: 'donut', height: 300, fontFamily: 'Inter, sans-serif' },
+        colors: [colors.primary, colors.secondary, '#285A48'], labels: ['To Do', 'In Progress', 'Completed'],
+        plotOptions: { pie: { donut: { size: '70%' } } }, legend: { position: 'bottom' },
+        theme: { mode: currentTheme }
+      });
+      chart2.render();
+      window.renderedCharts.push(chart2);
+
+      const chart3 = new ApexCharts(document.querySelector("#heatmapChart"), {
+        series: [
+          { name: 'Mon', data: [{x: 'John', y: 6}, {x: 'Alice', y: 8}, {x: 'Mike', y: 4}, {x: 'Rachel', y: 5}] },
+          { name: 'Tue', data: [{x: 'John', y: 8}, {x: 'Alice', y: 7}, {x: 'Mike', y: 6}, {x: 'Rachel', y: 4}] },
+          { name: 'Wed', data: [{x: 'John', y: 4}, {x: 'Alice', y: 5}, {x: 'Mike', y: 8}, {x: 'Rachel', y: 8}] },
+          { name: 'Thu', data: [{x: 'John', y: 7}, {x: 'Alice', y: 6}, {x: 'Mike', y: 5}, {x: 'Rachel', y: 6}] },
+          { name: 'Fri', data: [{x: 'John', y: 5}, {x: 'Alice', y: 8}, {x: 'Mike', y: 7}, {x: 'Rachel', y: 7}] }
+        ],
+        chart: { type: 'heatmap', height: 300, fontFamily: 'Inter, sans-serif', toolbar: { show: false } },
+        colors: [colors.primary],
+        dataLabels: { enabled: true },
+        theme: { mode: currentTheme }
+      });
+      chart3.render();
+      window.renderedCharts.push(chart3);
+
+      const chart4 = new ApexCharts(document.querySelector("#radialStatusChart"), {
+        series: [82, 64, 45],
+        chart: { type: 'radialBar', height: 300, fontFamily: 'Inter, sans-serif' },
+        colors: [colors.primary, colors.secondary, '#285A48'],
+        labels: ['Development', 'Design', 'QA'],
+        plotOptions: {
+          radialBar: {
+            dataLabels: {
+              name: { fontSize: '22px' },
+              value: { fontSize: '16px' },
+              total: {
+                show: true,
+                label: 'Overall',
+                formatter: function (w) { return '63.6%' }
+              }
+            }
+          }
+        },
+        theme: { mode: currentTheme }
+      });
+      chart4.render();
+      window.renderedCharts.push(chart4);
+    });
+  </script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

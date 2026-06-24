@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice - FRCHN UI</title>
+  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/vendor/tabler-icons/tabler-icons.min.css">
+  
+  
+  <link href="../../assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+  <div id="sidebar-overlay"></div>
+  <div class="d-flex min-vh-100">
+    <aside id="sidebar" class="border-end d-flex flex-column">
+      <div class="p-4 d-flex align-items-center justify-content-between">
+        <h3 class="m-0 font-headings" style="color: var(--color-green-dark);">FRCHN UI</h3>
+        <button id="sidebarClose" class="btn btn-light d-lg-none border-0"><i class="ti ti-x"></i></button>
+      </div>
+                  <nav class="nav flex-column flex-grow-1 py-2">
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/index.html"><i class="ti ti-dashboard"></i> Dashboard</a>
+        <div class="sidebar-section" data-section="dashboards">
+          <div class="sidebar-section-header"><span><i class="ti ti-chart-bar me-2"></i>Dashboards</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/analytics.html"><i class="ti ti-chart-line"></i> Analytics</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/ecommerce.html"><i class="ti ti-shopping-cart"></i> E-Commerce</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/crm.html"><i class="ti ti-users"></i> CRM</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/projects.html"><i class="ti ti-briefcase"></i> Projects</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="apps">
+          <div class="sidebar-section-header"><span><i class="ti ti-apps me-2"></i>Apps</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/kanban.html"><i class="ti ti-layout-kanban"></i> Kanban Board</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/calendar.html"><i class="ti ti-calendar"></i> Calendar</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="layouts">
+          <div class="sidebar-section-header"><span><i class="ti ti-layout me-2"></i>Layouts</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-vertical.html"><i class="ti ti-layout-sidebar"></i> Vertical Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-top.html"><i class="ti ti-layout-topbar"></i> Top Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-combo.html"><i class="ti ti-layout-grid"></i> Combo Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-double-top.html"><i class="ti ti-layout-navbar"></i> Double Top</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-transparent-navbar.html"><i class="ti ti-eye"></i> Transparent</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-vibrant-navbar.html"><i class="ti ti-palette"></i> Vibrant</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-card-navbar.html"><i class="ti ti-id"></i> Card Navbar</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../vertical-menu-template-no-customizer/layout-inverted-navbar.html"><i class="ti ti-arrows-down-right"></i> Inverted</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="ecommerce">
+          <div class="sidebar-section-header"><span><i class="ti ti-report-money me-2"></i>Ecommerce</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="product-grid.html"><i class="ti ti-grid-dots"></i> Product Grid</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="product-list.html"><i class="ti ti-list"></i> Product List</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="product-detail.html"><i class="ti ti-package"></i> Product Detail</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="cart.html"><i class="ti ti-shopping-cart"></i> Cart</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="checkout.html"><i class="ti ti-credit-card"></i> Checkout</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="orders.html"><i class="ti ti-file-invoice"></i> Orders</a>
+            <a class="nav-link nav-link-custom rounded mb-1 active" href="invoice.html"><i class="ti ti-note"></i> Invoice</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="extended-ui">
+          <div class="sidebar-section-header"><span><i class="ti ti-component me-2"></i>Extended UI</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/accordion.html"><i class="ti ti-layout-list"></i> Accordion</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/alerts.html"><i class="ti ti-alert-triangle"></i> Alerts</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/buttons.html"><i class="ti ti-hand-click"></i> Buttons</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/cards.html"><i class="ti ti-square"></i> Cards</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/carousel.html"><i class="ti ti-carousel-horizontal"></i> Carousel</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/forms.html"><i class="ti ti-edit"></i> Forms</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/modals.html"><i class="ti ti-window-maximize"></i> Modals</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/pagination.html"><i class="ti ti-dots"></i> Pagination</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/progress.html"><i class="ti ti-progress"></i> Progress</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/tables.html"><i class="ti ti-table"></i> Tables</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/timeline.html"><i class="ti ti-git-commit"></i> Timeline</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/advanced-forms.html"><i class="ti ti-settings-automation"></i> Advanced Forms</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="auth">
+          <div class="sidebar-section-header"><span><i class="ti ti-lock me-2"></i>Authentication</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login.html"><i class="ti ti-login"></i> Login</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register.html"><i class="ti ti-user-plus"></i> Register</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/forgot-password.html"><i class="ti ti-key"></i> Forgot Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/reset-password.html"><i class="ti ti-refresh"></i> Reset Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-split.html"><i class="ti ti-layout-sidebar-right"></i> Login Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register-split.html"><i class="ti ti-user-check"></i> Register Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-cover.html"><i class="ti ti-photo"></i> Login Cover</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="errors">
+          <div class="sidebar-section-header"><span><i class="ti ti-alert-circle me-2"></i>Errors</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/404.html"><i class="ti ti-help"></i> Error 404</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/500.html"><i class="ti ti-server-crash"></i> Error 500</a>
+          </div>
+        </div>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/playground.html"><i class="ti ti-adjustments-alt"></i> Layout Playground</a>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="../vertical-menu-template-no-customizer/documentation.html"><i class="ti ti-book-2"></i> Documentation</a>
+      </nav>
+    </aside>
+    <div id="main-content" class="flex-grow-1 d-flex flex-column">
+      <header class="navbar navbar-expand-lg navbar-light mx-4 mt-3 px-4 rounded-3 border navbar-floating">
+        <button id="sidebarToggle" class="btn btn-light border-0 me-3"><i class="ti ti-menu-2 fs-4"></i></button>
+        <div class="flex-grow-1"><span class="font-headings fs-5 mb-0 text-muted">E-Commerce / Invoice</span></div>
+        <div class="d-flex align-items-center gap-3">
+          <button id="themeToggle" class="btn btn-light border-0"><i id="themeIcon" class="ti ti-moon fs-4 text-secondary"></i></button>
+          <div class="dropdown">
+  <button class="btn p-0 border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center" style="width:40px;height:40px;font-weight:bold;">U</div>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end shadow-lg" style="min-width:200px;">
+    <li class="px-3 py-2 border-bottom">
+      <div class="fw-semibold">John Doe</div>
+      <small class="text-muted">john@frchn.com</small>
+    </li>
+    <li><a class="dropdown-item" href="../extended-ui/forms.html"><i class="ti ti-user me-2"></i>My Profile</a></li>
+    <li><a class="dropdown-item" href="../vertical-menu-template-no-customizer/settings.html"><i class="ti ti-settings me-2"></i>Settings</a></li>
+    <li><a class="dropdown-item" href="checkout.html"><i class="ti ti-credit-card me-2"></i>Billing</a></li>
+    <li><a class="dropdown-item" href="../vertical-menu-template-no-customizer/help-center.html"><i class="ti ti-lifebuoy me-2"></i>Help Center</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item text-danger" href="../auth/login.html"><i class="ti ti-logout me-2"></i>Log Out</a></li>
+  </ul>
+</div>
+        </div>
+      </header>
+      <main class="p-4 flex-grow-1">
+        <div class="card border-0 p-4 mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-start mb-4">
+            <div>
+              <h2 class="font-headings mb-1" style="color:var(--color-green-dark);">FRCHN UI</h2>
+              <p class="text-muted small mb-0">123 Business Avenue</p>
+              <p class="text-muted small">New York, NY 10001</p>
+            </div>
+            <div class="text-end">
+              <h3 class="font-headings">INVOICE</h3>
+              <p class="text-muted mb-1"><strong>Invoice #:</strong> INV-001</p>
+              <p class="text-muted mb-1"><strong>Date:</strong> June 20, 2026</p>
+              <p class="text-muted"><strong>Status:</strong> <span class="badge bg-success-subtle text-success" style="border-radius:6px;">Paid</span></p>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-sm-6"><h6 class="text-muted fw-bold mb-2">Bill To:</h6><p class="mb-0 fw-semibold">Jane Doe</p><p class="text-muted small mb-0">jane@email.com</p><p class="text-muted small">456 Customer Lane</p></div>
+            <div class="col-sm-6 text-sm-end"><h6 class="text-muted fw-bold mb-2">Payment Method:</h6><p class="text-muted mb-0">Credit Card ****4242</p><p class="text-muted small">Paid on June 20, 2026</p></div>
+          </div>
+          <div class="table-responsive mb-4">
+            <table class="table align-middle">
+              <thead><tr style="background:var(--bg-body);"><th class="border-0 text-muted">Item</th><th class="border-0 text-muted">Qty</th><th class="border-0 text-muted">Unit Price</th><th class="border-0 text-muted text-end">Total</th></tr></thead>
+              <tbody>
+                <tr><td class="fw-semibold">Premium Widget Pro</td><td>2</td><td>$49.99</td><td class="text-end fw-semibold">$99.98</td></tr>
+                <tr><td class="fw-semibold">Deluxe Gadget</td><td>1</td><td>$129.50</td><td class="text-end fw-semibold">$129.50</td></tr>
+                <tr><td class="fw-semibold">Smart Device</td><td>1</td><td>$219.00</td><td class="text-end fw-semibold">$219.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="d-flex justify-content-end">
+            <div style="width:280px;">
+              <div class="d-flex justify-content-between mb-2"><span class="text-muted">Subtotal</span><span class="fw-semibold">$448.48</span></div>
+              <div class="d-flex justify-content-between mb-2"><span class="text-muted">Shipping</span><span class="fw-semibold text-success">Free</span></div>
+              <div class="d-flex justify-content-between mb-2"><span class="text-muted">Tax (10%)</span><span class="fw-semibold">$44.85</span></div>
+              <hr>
+              <div class="d-flex justify-content-between"><h5 class="font-headings mb-0">Total</h5><h5 class="mb-0" style="color:var(--color-green-dark);font-weight:700;">$493.33</h5></div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-between">
+          <a href="orders.html" class="btn btn-outline-success fw-bold" style="border-radius:8px;"><i class="ti ti-arrow-left me-1"></i> Back to Orders</a>
+          <button class="btn fw-bold" style="background:var(--color-green-dark);color:#fff;border-radius:8px;" onclick="window.print()"><i class="ti ti-printer me-1"></i> Print Invoice</button>
+        </div>
+      </main>
+            <!-- Footer -->
+      <footer class="content-footer footer bg-transparent py-3 px-4 border-top mt-auto" style="border-color: var(--border-color) !important;">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+          <span class="text-muted">&copy; 2026 <a href="#" class="text-decoration-none" style="color: var(--color-teal-medium); font-weight: 600;">FRCHN UI</a> &bull; All rights reserved.</span>
+          <span class="text-muted">FRCHN-2026 V.1.0</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../../assets/js/config.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

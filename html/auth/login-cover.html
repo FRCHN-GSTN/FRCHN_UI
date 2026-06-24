@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Cover - FRCHN UI</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fonts -->
+  
+  
+  <link href="../../assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <!-- FontAwesome & Bootstrap Icons -->
+  <link rel="stylesheet" href="../../assets/vendor/fontawesome/all.min.css">
+  <link rel="stylesheet" href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <style>
+    .cover-bg {
+      background: linear-gradient(rgba(9, 20, 19, 0.8), rgba(9, 20, 19, 0.85)), url('https://picsum.photos/1920/1080') no-repeat center center;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container-fluid p-0">
+    <div class="cover-bg">
+      <div class="card border-0 auth-card mx-3" style="backdrop-filter: blur(10px); background-color: rgba(12, 28, 26, 0.85); color: #f0f7f4;">
+        <div class="text-center mb-4">
+          <h2 class="font-headings" style="color: var(--color-mint-light);">FRCHN UI</h2>
+          <p class="text-white-50 small">Premium dashboard portal sign-in</p>
+        </div>
+
+        <form action="../vertical-menu-template-no-customizer/index.html" method="GET">
+          <div class="mb-3">
+            <label class="form-label text-white-50 small fw-semibold">Email or Username</label>
+            <input type="text" class="form-control py-2 bg-transparent text-white border-secondary" placeholder="name@domain.com" style="border-radius: 8px;" required>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <label class="form-label text-white-50 small fw-semibold mb-0">Password</label>
+              <a href="forgot-password.html" class="text-decoration-none small text-success-subtle">Forgot Password?</a>
+            </div>
+            <input type="password" class="form-control py-2 bg-transparent text-white border-secondary" placeholder="••••••••" style="border-radius: 8px;" required>
+          </div>
+          <div class="mb-4 form-check">
+            <input type="checkbox" class="form-check-input" id="rememberMe">
+            <label class="form-check-label text-white-50 small" for="rememberMe">Remember Me</label>
+          </div>
+          <button type="submit" class="btn w-100 fw-bold py-2" style="background: var(--color-mint-light); color: var(--color-teal-black); border-radius: 8px;">
+            Sign In
+          </button>
+        </form>
+
+        <div class="text-center mt-4">
+          <p class="text-white-50 small mb-0">Go back to centered version? <a href="login.html" class="text-decoration-none text-success-subtle" style="font-weight: 600;">Sign in here</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Playground - FRCHN UI</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="../../assets/vendor/tabler-icons/tabler-icons.min.css">
+  <!-- Fonts -->
+  <link href="../../assets/vendor/google-fonts/fonts.css" rel="stylesheet">
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <style>
+    /* Styling for vibrant / inverted navbar preview classes on playground page */
+    .navbar-vibrant-preview {
+      background: linear-gradient(135deg, var(--color-green-dark) 0%, var(--color-teal-medium) 100%) !important;
+      color: #fff !important;
+      border: 0 !important;
+    }
+    .navbar-vibrant-preview input,
+    .navbar-vibrant-preview button {
+      color: #fff !important;
+    }
+    .navbar-vibrant-preview input::placeholder {
+      color: rgba(255,255,255,0.7) !important;
+    }
+    .navbar-card-preview {
+      border: 1px solid var(--border-color) !important;
+      background-color: var(--bg-card) !important;
+      border-radius: var(--border-radius-custom) !important;
+      box-shadow: var(--soft-shadow) !important;
+    }
+    .navbar-inverted-preview {
+      background-color: var(--color-teal-black) !important;
+      color: #fff !important;
+      border: 0 !important;
+    }
+    .navbar-inverted-preview input,
+    .navbar-inverted-preview button {
+      color: #fff !important;
+    }
+    .navbar-inverted-preview input::placeholder {
+      color: rgba(255,255,255,0.7) !important;
+    }
+    .navbar-transparent-preview {
+      background-color: transparent !important;
+      border-color: transparent !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Overlay for mobile sidebar navigation -->
+  <div id="sidebar-overlay"></div>
+
+  <div class="d-flex min-vh-100">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="border-end d-flex flex-column">
+      <div class="p-4 d-flex align-items-center justify-content-between">
+        <h3 class="m-0 font-headings" style="color: var(--color-green-dark);">FRCHN UI</h3>
+        <button id="sidebarClose" class="btn btn-light d-lg-none border-0" type="button">
+          <i class="ti ti-x"></i>
+        </button>
+      </div>
+      
+            <nav class="nav flex-column flex-grow-1 py-2">
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="index.html"><i class="ti ti-dashboard"></i> Dashboard</a>
+        <div class="sidebar-section" data-section="dashboards">
+          <div class="sidebar-section-header"><span><i class="ti ti-chart-bar me-2"></i>Dashboards</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/analytics.html"><i class="ti ti-chart-line"></i> Analytics</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/ecommerce.html"><i class="ti ti-shopping-cart"></i> E-Commerce</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/crm.html"><i class="ti ti-users"></i> CRM</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../dashboards/projects.html"><i class="ti ti-briefcase"></i> Projects</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="apps">
+          <div class="sidebar-section-header"><span><i class="ti ti-apps me-2"></i>Apps</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/kanban.html"><i class="ti ti-layout-kanban"></i> Kanban Board</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../apps/calendar.html"><i class="ti ti-calendar"></i> Calendar</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="layouts">
+          <div class="sidebar-section-header"><span><i class="ti ti-layout me-2"></i>Layouts</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-vertical.html"><i class="ti ti-layout-sidebar"></i> Vertical Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-top.html"><i class="ti ti-layout-topbar"></i> Top Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-combo.html"><i class="ti ti-layout-grid"></i> Combo Menu</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-double-top.html"><i class="ti ti-layout-navbar"></i> Double Top</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-transparent-navbar.html"><i class="ti ti-eye"></i> Transparent</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-vibrant-navbar.html"><i class="ti ti-palette"></i> Vibrant</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-card-navbar.html"><i class="ti ti-id"></i> Card Navbar</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="layout-inverted-navbar.html"><i class="ti ti-arrows-down-right"></i> Inverted</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="ecommerce">
+          <div class="sidebar-section-header"><span><i class="ti ti-report-money me-2"></i>Ecommerce</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-grid.html"><i class="ti ti-grid-dots"></i> Product Grid</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-list.html"><i class="ti ti-list"></i> Product List</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/product-detail.html"><i class="ti ti-package"></i> Product Detail</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/cart.html"><i class="ti ti-shopping-cart"></i> Cart</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/checkout.html"><i class="ti ti-credit-card"></i> Checkout</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/orders.html"><i class="ti ti-file-invoice"></i> Orders</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../ecommerce/invoice.html"><i class="ti ti-note"></i> Invoice</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="extended-ui">
+          <div class="sidebar-section-header"><span><i class="ti ti-component me-2"></i>Extended UI</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/accordion.html"><i class="ti ti-layout-list"></i> Accordion</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/alerts.html"><i class="ti ti-alert-triangle"></i> Alerts</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/buttons.html"><i class="ti ti-hand-click"></i> Buttons</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/cards.html"><i class="ti ti-square"></i> Cards</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/carousel.html"><i class="ti ti-carousel-horizontal"></i> Carousel</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/forms.html"><i class="ti ti-edit"></i> Forms</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/modals.html"><i class="ti ti-window-maximize"></i> Modals</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/pagination.html"><i class="ti ti-dots"></i> Pagination</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/progress.html"><i class="ti ti-progress"></i> Progress</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/tables.html"><i class="ti ti-table"></i> Tables</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/timeline.html"><i class="ti ti-git-commit"></i> Timeline</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../extended-ui/advanced-forms.html"><i class="ti ti-settings-automation"></i> Advanced Forms</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="auth">
+          <div class="sidebar-section-header"><span><i class="ti ti-lock me-2"></i>Authentication</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login.html"><i class="ti ti-login"></i> Login</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register.html"><i class="ti ti-user-plus"></i> Register</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/forgot-password.html"><i class="ti ti-key"></i> Forgot Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/reset-password.html"><i class="ti ti-refresh"></i> Reset Password</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-split.html"><i class="ti ti-layout-sidebar-right"></i> Login Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/register-split.html"><i class="ti ti-user-check"></i> Register Split</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../auth/login-cover.html"><i class="ti ti-photo"></i> Login Cover</a>
+          </div>
+        </div>
+        <div class="sidebar-section" data-section="errors">
+          <div class="sidebar-section-header"><span><i class="ti ti-alert-circle me-2"></i>Errors</span><i class="ti ti-chevron-down"></i></div>
+          <div class="sidebar-section-body">
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/404.html"><i class="ti ti-help"></i> Error 404</a>
+            <a class="nav-link nav-link-custom rounded mb-1" href="../errors/500.html"><i class="ti ti-server-crash"></i> Error 500</a>
+          </div>
+        </div>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1 active" href="playground.html"><i class="ti ti-adjustments-alt"></i> Layout Playground</a>
+        <a class="nav-link nav-link-custom py-3 px-4 rounded mb-1" href="documentation.html"><i class="ti ti-book-2"></i> Documentation</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div id="main-content" class="flex-grow-1 d-flex flex-column">
+      <!-- Floating Navbar -->
+      <header id="mainNavbar" class="navbar navbar-expand-lg navbar-light mx-4 mt-3 px-4 rounded-3 border navbar-floating">
+        <button id="sidebarToggle" class="btn btn-light border-0 me-3" type="button">
+          <i class="ti ti-menu-2 fs-4"></i>
+        </button>
+        
+        <div class="flex-grow-1">
+          <input type="text" class="form-control border-0 bg-transparent" placeholder="Search..." style="max-width: 300px; border-radius: 8px;">
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <!-- Dark Mode Toggle -->
+          <button id="themeToggle" class="btn btn-light border-0" type="button" aria-label="Toggle Theme">
+            <i id="themeIcon" class="ti ti-moon fs-4 text-secondary"></i>
+          </button>
+
+          <div class="d-none d-sm-block">
+            <span class="badge bg-success-subtle text-success p-2">Mint Accent</span>
+          </div>
+          
+          <!-- Dropdown Profile -->
+          <div class="dropdown">
+            <button class="btn p-0 border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center" style="width:40px;height:40px;font-weight:bold;">U</div>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg" style="min-width:200px;">
+              <li class="px-3 py-2 border-bottom">
+                <div class="fw-semibold">John Doe</div>
+                <small class="text-muted">john@frchn.com</small>
+              </li>
+              <li><a class="dropdown-item" href="../extended-ui/forms.html"><i class="ti ti-user me-2"></i>My Profile</a></li>
+              <li><a class="dropdown-item" href="settings.html"><i class="ti ti-settings me-2"></i>Settings</a></li>
+              <li><a class="dropdown-item" href="../ecommerce/checkout.html"><i class="ti ti-credit-card me-2"></i>Billing</a></li>
+              <li><a class="dropdown-item" href="help-center.html"><i class="ti ti-lifebuoy me-2"></i>Help Center</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item text-danger" href="../auth/login.html"><i class="ti ti-logout me-2"></i>Log Out</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- Content Body -->
+      <main class="p-4 flex-grow-1" id="mainWrapper">
+        <!-- Title -->
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <div>
+            <h2 class="font-headings mb-1" style="font-weight: 700;">Layout Playground</h2>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: var(--color-teal-medium);">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Layout Playground</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          
+          <!-- Playground Controls -->
+          <div class="col-12 col-lg-8">
+            <div class="card border-0 p-4 mb-4">
+              <h5 class="font-headings fw-bold mb-4"><i class="ti ti-adjustments me-2 text-primary"></i>Customizer Panel</h5>
+              
+              <!-- 1. Theme Mode -->
+              <div class="mb-4 pb-3 border-bottom">
+                <h6 class="fw-bold mb-2">Theme Mode</h6>
+                <p class="text-muted small">Ubah skema warna dasar antara terang dan gelap.</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-outline-primary px-4 active" id="btnThemeLight" style="border-radius: 8px;">Light Mode</button>
+                  <button class="btn btn-outline-primary px-4" id="btnThemeDark" style="border-radius: 8px;">Dark Mode</button>
+                </div>
+              </div>
+
+              <!-- 2. Content Layout Width -->
+              <div class="mb-4 pb-3 border-bottom">
+                <h6 class="fw-bold mb-2">Layout Width</h6>
+                <p class="text-muted small">Pilih lebar area konten utama dashboard.</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-outline-primary px-4 active" id="btnLayoutFluid" style="border-radius: 8px;">Fluid (Full Width)</button>
+                  <button class="btn btn-outline-primary px-4" id="btnLayoutBoxed" style="border-radius: 8px;">Boxed (Max Width)</button>
+                </div>
+              </div>
+
+              <!-- 3. Dynamic Navbar Styles -->
+              <div class="mb-4 pb-3 border-bottom">
+                <h6 class="fw-bold mb-2">Vertical Navbar Styles</h6>
+                <p class="text-muted small">Uji coba gaya navbar mengambang secara langsung.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button class="btn btn-outline-primary px-3 active" id="btnNavDefault" style="border-radius: 8px;">Default Floating</button>
+                  <button class="btn btn-outline-primary px-3" id="btnNavCard" style="border-radius: 8px;">Card Style</button>
+                  <button class="btn btn-outline-primary px-3" id="btnNavTrans" style="border-radius: 8px;">Transparent</button>
+                  <button class="btn btn-outline-primary px-3" id="btnNavVib" style="border-radius: 8px;">Vibrant (Gradient)</button>
+                  <button class="btn btn-outline-primary px-3" id="btnNavInv" style="border-radius: 8px;">Inverted (Teal-Black)</button>
+                </div>
+              </div>
+
+              <!-- 4. Sidebar Styles -->
+              <div class="mb-4 pb-3 border-bottom">
+                <h6 class="fw-bold mb-2">Sidebar Style Variant</h6>
+                <p class="text-muted small">Sesuaikan tampilan navigasi sidebar utama.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button class="btn btn-outline-primary px-3 active" id="btnSideDefault" style="border-radius: 8px;">Default Teal-Black</button>
+                  <button class="btn btn-outline-primary px-3" id="btnSideGreen" style="border-radius: 8px;">Dark Green Accent</button>
+                  <button class="btn btn-outline-primary px-3" id="btnSideLight" style="border-radius: 8px;">Minimalist Light</button>
+                  <button class="btn btn-outline-primary px-3" id="btnSideGlass" style="border-radius: 8px;">Glassmorphism</button>
+                </div>
+              </div>
+
+              <!-- 5. Branding Color Themes (CSS Variables) -->
+              <div class="mb-4 pb-3 border-bottom">
+                <h6 class="fw-bold mb-2">Accent Color Theme (Dynamic CSS Variables)</h6>
+                <p class="text-muted small">Pilih template warna atau kustomisasi warna aksen utama sistem secara langsung.</p>
+                
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <button class="btn btn-sm btn-outline-success px-3 active" id="presetMint" style="border-radius: 6px;">Mint Teal (Default)</button>
+                  <button class="btn btn-sm btn-outline-primary px-3" id="presetBlue" style="border-radius: 6px;">Ocean Blue</button>
+                  <button class="btn btn-sm btn-outline-warning px-3" id="presetOrange" style="border-radius: 6px;">Sunset Orange</button>
+                  <button class="btn btn-sm btn-outline-danger px-3" id="presetRose" style="border-radius: 6px;">Crimson Rose</button>
+                  <button class="btn btn-sm btn-outline-secondary px-3" id="presetPurple" style="border-radius: 6px;" style="color: #6f42c1; border-color: #6f42c1;">Royal Purple</button>
+                </div>
+
+                <div class="row g-3 align-items-center">
+                  <div class="col-6 col-sm-4">
+                    <label for="pickPrimaryColor" class="form-label small text-muted">Primary Color</label>
+                    <div class="d-flex align-items-center gap-2">
+                      <input type="color" class="form-control form-control-color border-0 p-0" id="pickPrimaryColor" value="#408A71" title="Choose primary color" style="width: 40px; height: 40px; border-radius: 6px; cursor: pointer;">
+                      <span class="small fw-semibold text-muted" id="hexPrimary">#408A71</span>
+                    </div>
+                  </div>
+                  <div class="col-6 col-sm-4">
+                    <label for="pickLightColor" class="form-label small text-muted">Light Accent</label>
+                    <div class="d-flex align-items-center gap-2">
+                      <input type="color" class="form-control form-control-color border-0 p-0" id="pickLightColor" value="#B0E4CC" title="Choose light accent color" style="width: 40px; height: 40px; border-radius: 6px; cursor: pointer;">
+                      <span class="small fw-semibold text-muted" id="hexLight">#B0E4CC</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. Text Direction -->
+              <div>
+                <h6 class="fw-bold mb-2">Text Direction</h6>
+                <p class="text-muted small">Uji coba simulasi peletakan tulisan (LTR / RTL).</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-outline-primary px-4 active" id="btnDirLtr" style="border-radius: 8px;">LTR (Left-to-Right)</button>
+                  <button class="btn btn-outline-primary px-4" id="btnDirRtl" style="border-radius: 8px;">RTL (Right-to-Left)</button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Card 2: Interactive Mock Preview -->
+            <div class="card border-0 p-4 mb-4">
+              <h5 class="font-headings fw-bold mb-3"><i class="ti ti-eye me-2 text-primary"></i>Live Component Preview</h5>
+              <p class="text-muted small mb-4">Elemen di bawah ini bereaksi secara langsung terhadap skema warna aksen dan mode tema yang Anda sesuaikan di atas.</p>
+              
+              <div class="p-4 rounded border" style="background-color: var(--bg-card); border-color: var(--border-color) !important; border-radius: 12px;">
+                <div class="row g-4">
+                  <div class="col-12 col-md-6">
+                    <h6 class="fw-bold mb-2 text-muted">CTA Buttons & Badges</h6>
+                    <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+                      <button class="btn text-white fw-bold px-3 py-2" style="background-color: var(--color-teal-medium); border-radius: 8px;">Primary Button</button>
+                      <button class="btn btn-outline-secondary fw-semibold px-3 py-2" style="border-radius: 8px; border-color: var(--color-teal-medium); color: var(--color-teal-medium);">Outline Accent</button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="badge px-3 py-2" style="background-color: var(--color-mint-light); color: var(--color-green-dark); font-weight: 600; border-radius: 6px;">Mint Badge</span>
+                      <span class="badge px-3 py-2 text-white" style="background-color: var(--color-teal-medium); font-weight: 600; border-radius: 6px;">Medium Teal</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <h6 class="fw-bold mb-2 text-muted">Input Focus Ring & Progress</h6>
+                    <div class="mb-3">
+                      <input type="text" class="form-control" placeholder="Focus me to see color ring..." style="border-radius: 8px; border-color: var(--border-color);">
+                    </div>
+                    <div>
+                      <div class="d-flex justify-content-between mb-1 small text-muted"><span class="fw-semibold">Project Completeness</span><span>74%</span></div>
+                      <div class="progress" style="height: 10px; border-radius: 10px; background-color: var(--border-color);">
+                        <div class="progress-bar" style="width: 74%; border-radius: 10px; background-color: var(--color-teal-medium);"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Code Generator -->
+            <div class="card border-0 p-4">
+              <h5 class="font-headings fw-bold mb-3"><i class="ti ti-code me-2 text-primary"></i>CSS Variable Code Exporter</h5>
+              <p class="text-muted small mb-3">Salin kode CSS berikut dan letakkan di berkas konfigurasi CSS proyek Anda untuk menerapkan skema warna kustom ini.</p>
+              
+              <textarea class="form-control font-monospace small mb-3" id="cssExporter" rows="5" readonly style="background-color: var(--bg-body); border-color: var(--border-color); border-radius: 8px; font-size: 13px; color: var(--color-teal-black);"></textarea>
+              <button class="btn btn-sm btn-outline-primary fw-semibold" id="btnCopyCss" style="border-radius: 6px;"><i class="ti ti-copy me-1"></i> Copy CSS Variables</button>
+            </div>
+          </div>
+
+          <!-- Description and status card -->
+          <div class="col-12 col-lg-4">
+            <div class="card border-0 p-4 h-100">
+              <h5 class="font-headings fw-bold mb-3">Live Status</h5>
+              <p class="text-muted small mb-4">Gunakan panel di sebelah kiri untuk menyesuaikan tampilan halaman ini secara instan.</p>
+              
+              <ul class="list-group list-group-flush mb-4 small">
+                <li class="list-group-item d-flex justify-content-between px-0 bg-transparent border-color">
+                  <span class="text-muted">Active Theme:</span>
+                  <span class="fw-bold text-success" id="statusTheme">Light</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between px-0 bg-transparent border-color">
+                  <span class="text-muted">Layout Mode:</span>
+                  <span class="fw-bold text-success" id="statusLayout">Fluid</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between px-0 bg-transparent border-color">
+                  <span class="text-muted">Navbar Style:</span>
+                  <span class="fw-bold text-success" id="statusNavbar">Default Floating</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between px-0 bg-transparent border-color">
+                  <span class="text-muted">Sidebar Style:</span>
+                  <span class="fw-bold text-success" id="statusSidebar">Default Teal-Black</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between px-0 bg-transparent border-0">
+                  <span class="text-muted">Text Direction:</span>
+                  <span class="fw-bold text-success" id="statusDirection">LTR</span>
+                </li>
+              </ul>
+              
+              <div class="p-3 rounded border border-info bg-info-subtle text-info small mt-auto" style="border-radius: 8px;">
+                <i class="ti ti-info-circle me-1 align-middle"></i> 
+                Playground ini mensimulasikan file layouts statis yang dapat Anda temukan langsung di menu <strong>Layouts</strong> pada sidebar.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+      <!-- Footer -->
+      <footer class="content-footer footer bg-transparent py-3 px-4 border-top mt-auto" style="border-color: var(--border-color) !important;">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+          <span class="text-muted">&copy; 2026 <a href="#" class="text-decoration-none" style="color: var(--color-teal-medium); font-weight: 600;">FRCHN UI</a> &bull; All rights reserved.</span>
+          <span class="text-muted">FRCHN-2026 V.1.0</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- Core Custom JS -->
+  <script src="../../assets/js/main.js"></script>
+  
+  <!-- Customizer Live Playground Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const htmlElement = document.documentElement;
+      const mainNavbar = document.getElementById('mainNavbar');
+      const mainWrapper = document.getElementById('mainWrapper');
+      const sidebar = document.getElementById('sidebar');
+      
+      // Status elements
+      const statusTheme = document.getElementById('statusTheme');
+      const statusLayout = document.getElementById('statusLayout');
+      const statusNavbar = document.getElementById('statusNavbar');
+      const statusSidebar = document.getElementById('statusSidebar');
+      const statusDirection = document.getElementById('statusDirection');
+
+      // Theme toggle handlers
+      const btnThemeLight = document.getElementById('btnThemeLight');
+      const btnThemeDark = document.getElementById('btnThemeDark');
+      const themeIcon = document.getElementById('themeIcon');
+
+      function setTheme(theme) {
+        htmlElement.setAttribute('data-bs-theme', theme);
+        statusTheme.textContent = theme === 'dark' ? 'Dark' : 'Light';
+        if (theme === 'dark') {
+          btnThemeDark.classList.add('active');
+          btnThemeLight.classList.remove('active');
+          if (themeIcon) themeIcon.className = 'ti ti-sun fs-4 text-warning';
+        } else {
+          btnThemeLight.classList.add('active');
+          btnThemeDark.classList.remove('active');
+          if (themeIcon) themeIcon.className = 'ti ti-moon fs-4 text-secondary';
+        }
+      }
+
+      btnThemeLight.addEventListener('click', () => setTheme('light'));
+      btnThemeDark.addEventListener('click', () => setTheme('dark'));
+
+      // Layout width toggle
+      const btnLayoutFluid = document.getElementById('btnLayoutFluid');
+      const btnLayoutBoxed = document.getElementById('btnLayoutBoxed');
+
+      btnLayoutFluid.addEventListener('click', () => {
+        mainWrapper.classList.remove('container');
+        mainWrapper.classList.add('container-fluid');
+        btnLayoutFluid.classList.add('active');
+        btnLayoutBoxed.classList.remove('active');
+        statusLayout.textContent = 'Fluid';
+      });
+
+      btnLayoutBoxed.addEventListener('click', () => {
+        mainWrapper.classList.remove('container-fluid');
+        mainWrapper.classList.add('container');
+        btnLayoutBoxed.classList.add('active');
+        btnLayoutFluid.classList.remove('active');
+        statusLayout.textContent = 'Boxed';
+      });
+
+      // Navbar Styles
+      const btnNavDefault = document.getElementById('btnNavDefault');
+      const btnNavCard = document.getElementById('btnNavCard');
+      const btnNavTrans = document.getElementById('btnNavTrans');
+      const btnNavVib = document.getElementById('btnNavVib');
+      const btnNavInv = document.getElementById('btnNavInv');
+
+      function clearNavbarStyles() {
+        mainNavbar.classList.remove('navbar-vibrant-preview', 'navbar-card-preview', 'navbar-inverted-preview', 'navbar-transparent-preview', 'border');
+        [btnNavDefault, btnNavCard, btnNavTrans, btnNavVib, btnNavInv].forEach(btn => btn.classList.remove('active'));
+      }
+
+      btnNavDefault.addEventListener('click', () => {
+        clearNavbarStyles();
+        mainNavbar.classList.add('border');
+        btnNavDefault.classList.add('active');
+        statusNavbar.textContent = 'Default Floating';
+      });
+
+      btnNavCard.addEventListener('click', () => {
+        clearNavbarStyles();
+        mainNavbar.classList.add('navbar-card-preview');
+        btnNavCard.classList.add('active');
+        statusNavbar.textContent = 'Card Style';
+      });
+
+      btnNavTrans.addEventListener('click', () => {
+        clearNavbarStyles();
+        mainNavbar.classList.add('navbar-transparent-preview');
+        btnNavTrans.classList.add('active');
+        statusNavbar.textContent = 'Transparent';
+      });
+
+      btnNavVib.addEventListener('click', () => {
+        clearNavbarStyles();
+        mainNavbar.classList.add('navbar-vibrant-preview');
+        btnNavVib.classList.add('active');
+        statusNavbar.textContent = 'Vibrant (Gradient)';
+      });
+
+      btnNavInv.addEventListener('click', () => {
+        clearNavbarStyles();
+        mainNavbar.classList.add('navbar-inverted-preview');
+        btnNavInv.classList.add('active');
+        statusNavbar.textContent = 'Inverted (Teal-Black)';
+      });
+
+      // Sidebar Style Variants
+      const btnSideDefault = document.getElementById('btnSideDefault');
+      const btnSideGreen = document.getElementById('btnSideGreen');
+      const btnSideLight = document.getElementById('btnSideLight');
+      const btnSideGlass = document.getElementById('btnSideGlass');
+
+      function clearSidebarStyles() {
+        sidebar.style.background = '';
+        sidebar.style.backdropFilter = '';
+        sidebar.style.borderColor = '';
+        [btnSideDefault, btnSideGreen, btnSideLight, btnSideGlass].forEach(btn => btn.classList.remove('active'));
+      }
+
+      btnSideDefault.addEventListener('click', () => {
+        clearSidebarStyles();
+        btnSideDefault.classList.add('active');
+        statusSidebar.textContent = 'Default Teal-Black';
+      });
+
+      btnSideGreen.addEventListener('click', () => {
+        clearSidebarStyles();
+        sidebar.style.background = 'var(--color-green-dark)';
+        btnSideGreen.classList.add('active');
+        statusSidebar.textContent = 'Dark Green Accent';
+      });
+
+      btnSideLight.addEventListener('click', () => {
+        clearSidebarStyles();
+        sidebar.style.background = '#ffffff';
+        btnSideLight.classList.add('active');
+        statusSidebar.textContent = 'Minimalist Light';
+      });
+
+      btnSideGlass.addEventListener('click', () => {
+        clearSidebarStyles();
+        sidebar.style.background = 'rgba(255, 255, 255, 0.4)';
+        sidebar.style.backdropFilter = 'blur(10px)';
+        btnSideGlass.classList.add('active');
+        statusSidebar.textContent = 'Glassmorphism';
+      });
+
+      // Dynamic Colors & Preset Handlers
+      const pickPrimaryColor = document.getElementById('pickPrimaryColor');
+      const pickLightColor = document.getElementById('pickLightColor');
+      const hexPrimary = document.getElementById('hexPrimary');
+      const hexLight = document.getElementById('hexLight');
+      const cssExporter = document.getElementById('cssExporter');
+      const btnCopyCss = document.getElementById('btnCopyCss');
+
+      const presetMint = document.getElementById('presetMint');
+      const presetBlue = document.getElementById('presetBlue');
+      const presetOrange = document.getElementById('presetOrange');
+      const presetRose = document.getElementById('presetRose');
+      const presetPurple = document.getElementById('presetPurple');
+
+      const presets = {
+        mint: { primary: '#408A71', light: '#B0E4CC' },
+        blue: { primary: '#1e88e5', light: '#bbdefb' },
+        orange: { primary: '#ff9800', light: '#ffe082' },
+        rose: { primary: '#e91e63', light: '#f8bbd0' },
+        purple: { primary: '#6f42c1', light: '#e1bee7' }
+      };
+
+      function updateAccentColors(primary, light) {
+        // Set CSS Variables on Root document
+        htmlElement.style.setProperty('--color-teal-medium', primary);
+        htmlElement.style.setProperty('--color-mint-light', light);
+
+        // Update picker inputs and text labels
+        pickPrimaryColor.value = primary;
+        pickLightColor.value = light;
+        hexPrimary.textContent = primary.toUpperCase();
+        hexLight.textContent = light.toUpperCase();
+
+        // Regenerate exported CSS variables
+        cssExporter.value = `:root {\n  --color-teal-medium: ${primary};\n  --color-mint-light: ${light};\n}`;
+      }
+
+      function selectPreset(presetName, btn) {
+        [presetMint, presetBlue, presetOrange, presetRose, presetPurple].forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const vals = presets[presetName];
+        updateAccentColors(vals.primary, vals.light);
+      }
+
+      presetMint.addEventListener('click', () => selectPreset('mint', presetMint));
+      presetBlue.addEventListener('click', () => selectPreset('blue', presetBlue));
+      presetOrange.addEventListener('click', () => selectPreset('orange', presetOrange));
+      presetRose.addEventListener('click', () => selectPreset('rose', presetRose));
+      presetPurple.addEventListener('click', () => selectPreset('purple', presetPurple));
+
+      pickPrimaryColor.addEventListener('input', (e) => {
+        updateAccentColors(e.target.value, pickLightColor.value);
+        [presetMint, presetBlue, presetOrange, presetRose, presetPurple].forEach(b => b.classList.remove('active'));
+      });
+
+      pickLightColor.addEventListener('input', (e) => {
+        updateAccentColors(pickPrimaryColor.value, e.target.value);
+        [presetMint, presetBlue, presetOrange, presetRose, presetPurple].forEach(b => b.classList.remove('active'));
+      });
+
+      // Initial Exporter value
+      updateAccentColors('#408A71', '#B0E4CC');
+
+      // Copy CSS to Clipboard
+      btnCopyCss.addEventListener('click', () => {
+        navigator.clipboard.writeText(cssExporter.value).then(() => {
+          const originalText = btnCopyCss.innerHTML;
+          btnCopyCss.innerHTML = '<i class="ti ti-check me-1"></i> Copied!';
+          setTimeout(() => {
+            btnCopyCss.innerHTML = originalText;
+          }, 2000);
+        });
+      });
+
+      // Text Direction
+      const btnDirLtr = document.getElementById('btnDirLtr');
+      const btnDirRtl = document.getElementById('btnDirRtl');
+
+      btnDirLtr.addEventListener('click', () => {
+        htmlElement.removeAttribute('dir');
+        btnDirLtr.classList.add('active');
+        btnDirRtl.classList.remove('active');
+        statusDirection.textContent = 'LTR';
+      });
+
+      btnDirRtl.addEventListener('click', () => {
+        htmlElement.setAttribute('dir', 'rtl');
+        btnDirRtl.classList.add('active');
+        btnDirLtr.classList.remove('active');
+        statusDirection.textContent = 'RTL';
+      });
+    });
+  </script>
+</body>
+</html>
