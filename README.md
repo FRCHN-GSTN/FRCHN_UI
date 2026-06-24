@@ -48,8 +48,7 @@ FRCHN_UI/
 │   └── vertical-menu-template-no-customizer/
 │                               # Halaman utama & 8 variasi tata letak navigasi
 │
-├── index.html                  # Landing Page Pemasaran Utama
-└── planning.md                 # Berkas perencanaan pengembangan proyek
+└── index.html                  # Landing Page Pemasaran Utama
 ```
 
 ---
